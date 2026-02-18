@@ -1,0 +1,47 @@
+{
+  "": {
+    "swift-dependencies": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/master.swiftdeps"
+  },
+  "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/Sources/FabricUI/Components/FabricButton.swift": {
+    "dependencies": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricButton.d",
+    "object": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricButton.swift.o",
+    "swiftmodule": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricButton~partial.swiftmodule",
+    "swift-dependencies": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricButton.swiftdeps",
+    "diagnostics": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricButton.dia"
+  },
+  "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/Sources/FabricUI/Components/FabricText.swift": {
+    "dependencies": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricText.d",
+    "object": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricText.swift.o",
+    "swiftmodule": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricText~partial.swiftmodule",
+    "swift-dependencies": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricText.swiftdeps",
+    "diagnostics": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricText.dia"
+  },
+  "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/Sources/FabricUI/Components/FabricTextField.swift": {
+    "dependencies": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricTextField.d",
+    "object": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricTextField.swift.o",
+    "swiftmodule": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricTextField~partial.swiftmodule",
+    "swift-dependencies": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricTextField.swiftdeps",
+    "diagnostics": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricTextField.dia"
+  },
+  "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/Sources/FabricUI/FabricUI.swift": {
+    "dependencies": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricUI.d",
+    "object": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricUI.swift.o",
+    "swiftmodule": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricUI~partial.swiftmodule",
+    "swift-dependencies": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricUI.swiftdeps",
+    "diagnostics": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricUI.dia"
+  },
+  "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/Sources/FabricUI/Theme/FabricTheme.swift": {
+    "dependencies": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricTheme.d",
+    "object": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricTheme.swift.o",
+    "swiftmodule": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricTheme~partial.swiftmodule",
+    "swift-dependencies": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricTheme.swiftdeps",
+    "diagnostics": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricTheme.dia"
+  },
+  "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/Sources/FabricUI/Theme/FabricThemeEnvironment.swift": {
+    "dependencies": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricThemeEnvironment.d",
+    "object": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricThemeEnvironment.swift.o",
+    "swiftmodule": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricThemeEnvironment~partial.swiftmodule",
+    "swift-dependencies": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricThemeEnvironment.swiftdeps",
+    "diagnostics": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUI.build/FabricThemeEnvironment.dia"
+  }
+}

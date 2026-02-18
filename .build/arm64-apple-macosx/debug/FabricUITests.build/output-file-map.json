@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUITests.build/master.swiftdeps"
+  },
+  "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/Tests/FabricUITests/FabricUITests.swift": {
+    "dependencies": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUITests.build/FabricUITests.d",
+    "object": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUITests.build/FabricUITests.swift.o",
+    "swiftmodule": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUITests.build/FabricUITests~partial.swiftmodule",
+    "swift-dependencies": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUITests.build/FabricUITests.swiftdeps",
+    "diagnostics": "/Users/f.kjamilov/Workspace/DesignLab/FabricUI/.build/arm64-apple-macosx/debug/FabricUITests.build/FabricUITests.dia"
+  }
+}
