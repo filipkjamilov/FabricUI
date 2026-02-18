@@ -17,14 +17,14 @@ A customizable SwiftUI component library with multiple design system presets (Ma
 
 Add FabricUI to your project via Xcode:
 1. File → Add Package Dependencies
-2. Enter the repository URL
-3. Select the version
+2. Enter: `https://github.com/filipkjamilov/FabricUI.git`
+3. Select version `0.1.0` or later
 
 Or add it to your `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "your-repo-url", from: "0.1.0")
+    .package(url: "https://github.com/filipkjamilov/FabricUI.git", from: "0.1.0")
 ]
 ```
 
